@@ -1,0 +1,3 @@
+# Lab Summary
+
+In this lab, I analyzed multiple n8n nodes and learned how workflow data moves through JSON structures between nodes. The most useful nodes for me were HTTP Request, IF, and Message a Model because they demonstrated API integration, workflow routing, and AI-powered automation. I learned that choosing nodes depends on the workflow objective, such as using IF for conditional routing, Merge for combining data, and Code for custom transformations. My top debugging tip is to always inspect input and output JSON carefully because most workflow issues are caused by incorrect JSON paths or routing conditions.
